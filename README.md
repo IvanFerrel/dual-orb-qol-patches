@@ -75,6 +75,8 @@ name as the new ROM. Keep a backup of it.
 Japanese ROM: MD5 `ba4b6f2c3195df69497f1f32fe697746`, SHA-1 `25fe4c1af89a7d09ffefab7d568d15865f153467`.
 A 512-byte copier header is removed automatically.
 
+The patches and the program are by Ivan Ferrel. The English translations are not included: they are separate projects by their own authors.
+
 ## Extras
 
 - **Growth tables:** the stats of the four heroes from level 1 to 99, in [`docs`](docs/Dual_Orb_Level_1_to_99_Stats.md).
