@@ -78,8 +78,7 @@ name as the new ROM. Keep a backup of it.
 |---|---|---|
 | Dual Orb - Seirei Tama Densetsu (Japan).sfc (No-Intro) | 1,572,864 | 9D7BD920 |
 | [English translation by minhnhattonthat](https://github.com/minhnhattonthat/dual-orb-seirei-tama-densetsu-en/releases), v1.5 | 2,097,152 | A1B429E9 |
-| [English translation by gametranslate.us](https://gametranslate.us/), v1.0.3 (latest) | 2,097,152 | BB01A078 |
-| [English translation by gametranslate.us](https://gametranslate.us/), v1.0.2 (older) | 2,097,152 | 9EA0B01A |
+| [English translation by gametranslate.us](https://gametranslate.us/), v1.0.3 | 2,097,152 | BB01A078 |
 
 Japanese ROM: MD5 `ba4b6f2c3195df69497f1f32fe697746`, SHA-1 `25fe4c1af89a7d09ffefab7d568d15865f153467`.
 A 512-byte copier header is removed automatically.

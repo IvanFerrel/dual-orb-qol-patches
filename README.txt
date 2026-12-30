@@ -32,10 +32,8 @@ A 512-byte copier header is removed automatically.
   MD5:   ba4b6f2c3195df69497f1f32fe697746
   SHA-1: 25fe4c1af89a7d09ffefab7d568d15865f153467
 - English translation by minhnhattonthat, v1.5: CRC32 A1B429E9
-- English translation by gametranslate.us, v1.0.3 (latest):
+- English translation by gametranslate.us, v1.0.3:
   CRC32 BB01A078
-- English translation by gametranslate.us, v1.0.2 (older):
-  CRC32 9EA0B01A
 
 ADDING PATCHES
 Press "Add a patch..." and choose an .ips file, or drag it onto the
