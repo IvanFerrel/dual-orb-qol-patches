@@ -94,3 +94,7 @@ A 512-byte copier header is removed automatically.
 ## Known issues
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
+
+## Legal
+
+Unofficial, free, non-commercial fan project, not affiliated with I'MAX or the current owners of the game. Dual Orb: Seirei Tama Densetsu is (c) 1993 I'MAX, and its names and characters belong to their owners. The game is not included: you need your own copy. Please don't sell these patches and don't share patched ROMs.
