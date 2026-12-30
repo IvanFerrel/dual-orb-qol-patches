@@ -1,7 +1,7 @@
 # Dual Orb (SNES) – Patcher
 
 A small Windows program that adds quality of life improvements to **Dual Orb: Seirei Tama Densetsu** (I'MAX, 1993).
-Tick the ones you want and it creates a patched copy of your ROM. It works with the original Japanese game and with both English fan translations.
+Tick the ones you want and it creates a patched copy of your ROM. It works with the original Japanese game and with the English fan translation by minhnhattonthat.
 
 | The patcher | Dual Orb |
 |---|---|
@@ -70,12 +70,11 @@ name as the new ROM. Keep a backup of it.
 |---|---|---|
 | Dual Orb - Seirei Tama Densetsu (Japan).sfc (No-Intro) | 1,572,864 | 9D7BD920 |
 | [English translation by minhnhattonthat](https://github.com/minhnhattonthat/dual-orb-seirei-tama-densetsu-en/releases), v1.5 | 2,097,152 | A1B429E9 |
-| [English translation by gametranslate.us](https://gametranslate.us/), v1.0.3 | 2,097,152 | BB01A078 |
 
 Japanese ROM: MD5 `ba4b6f2c3195df69497f1f32fe697746`, SHA-1 `25fe4c1af89a7d09ffefab7d568d15865f153467`.
 A 512-byte copier header is removed automatically.
 
-The patches and the program are by Ivan Ferrel. The English translations are not included: they are separate projects by their own authors.
+The patches and the program are by Ivan Ferrel. No translation is included: the English translation is a separate project by its own author.
 
 ## Extras
 

@@ -33,8 +33,6 @@ static class Core
         {
             case 0x9D7BD920: return "original Japanese version";
             case 0xA1B429E9: return "English translation by minhnhattonthat, v1.5";
-            case 0x9EA0B01A: return "English translation by gametranslate.us, v1.0.2";
-            case 0xBB01A078: return "English translation by gametranslate.us, v1.0.3";
         }
         return null;
     }
@@ -360,7 +358,7 @@ class MainForm : Form
             string known = Core.KnownRom(b);
             clean = known != null;
             if (clean) ShowRom("ROM is correct: " + known + ".", Color.Green);
-            else ShowRom("Warning: this is not one of the ROMs that work. The patched game may fail.", Color.Firebrick);
+            else ShowRom("This ROM is not on the list of tested ones. The patched game may fail.", Color.Firebrick);
         }
         catch (Exception e) { ShowRom("Can't use that file: " + e.Message, Color.Firebrick); }
     }
