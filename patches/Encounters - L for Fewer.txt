@@ -1,3 +1,2 @@
 Press L and take a step to switch between fewer battles (none in the first 20 steps) and the original rate. It starts with fewer. A sound tells you it changed.
 Group: Enc
-Recommended

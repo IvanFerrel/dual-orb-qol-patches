@@ -30,8 +30,8 @@ Tick the ones you want and it creates a patched copy of your ROM. It works with 
 | **Critical Hits** | Always | Every physical attack is a critical hit. |
 | **Demete and Sun Shard** | 4x Longer | The Demete spell and the Sun Shard keep random battles away for four times as long. |
 | **Encounters** | 40 Free Steps | No random battles in the first 40 steps after each one, and fewer after that. |
-| **Encounters** | L for Fewer ⭐ | Press L and take a step to switch between fewer battles (none in the first 20 steps) and the original rate. It starts with fewer. A sound tells you it changed. |
-| **Encounters** | L for None | Press L and take a step to turn random battles off or back on. Bosses and story battles still happen. A sound tells you it changed. |
+| **Encounters** | L for Fewer | Press L and take a step to switch between fewer battles (none in the first 20 steps) and the original rate. It starts with fewer. A sound tells you it changed. |
+| **Encounters** | L for None ⭐ | Press L and take a step to turn random battles off or back on. Bosses and story battles still happen. A sound tells you it changed. |
 | **Inn** | Free | Sleeping at an inn costs nothing. |
 | **Inn** | Price for One | You pay for one person, no matter how many are in the party. |
 | **Luck** | Always +4 | Every level up gives +4 Luck. In the original game it is random: 0, 2 or 4. |
