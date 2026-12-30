@@ -7,6 +7,16 @@ Tick the ones you want and it creates a patched copy of your ROM. It works with 
 |---|---|
 | ![The patcher window](screenshots/02_patcher.png) | ![Title screen](screenshots/01_title.png) |
 
+> [!WARNING]
+> **Game-breaking bug: Story Cutscene Warning (both Walking patches)**
+>
+> **Keep running OFF during the Resisty Home / Sealed Shrine escape leading into the Underground World, or the cutscene can hang.**
+>
+> *Why this happens:* During that escape sequence, **Teresa** leads the party in single file toward the cutscene trigger point at a fixed walking speed. If you run, Ralph moves ahead and overtakes Teresa, so the trigger point never fires.
+>
+> - **Hold R to Run:** simply **do not hold R** during this cutscene.
+> - **R Turns Running On and Off:** turn running OFF before entering, or press **R and a direction** during the sequence itself to go back to normal speed.
+
 ## Patches
 
 ⭐ = ticked by the **Recommended** button. When a patch has several options, you pick one.
@@ -46,9 +56,6 @@ Tick the ones you want and it creates a patched copy of your ROM. It works with 
 | ![Luck shown as 1](screenshots/05_luck_before.png) | ![Luck shown as 99](screenshots/06_luck_after.png) |
 | **Critical Hits - Always** | **Battle EXP - Full: everyone gets it all** |
 | ![Ralph dealt a crushing blow](screenshots/07_critical.png) | ![A battle with the four heroes](screenshots/08_battle.png) |
-
-> **Running and one story scene:** while Teresa leads the party out of the Sealed Shrine, on the way to the Underground
-> World, walk at normal speed. If you run past Teresa, the scene can freeze.
 
 ## How to use it
 
