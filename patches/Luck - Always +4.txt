@@ -1,0 +1,1 @@
+Every level up gives +4 Luck. In the original game it is random: 0, 2 or 4.

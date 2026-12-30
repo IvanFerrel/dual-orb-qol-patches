@@ -1,0 +1,2 @@
+Every surviving hero always gets half of the EXP.
+Group: EXP

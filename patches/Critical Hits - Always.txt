@@ -1,0 +1,2 @@
+Every physical attack is a critical hit.
+Group: Crit

@@ -1,0 +1,2 @@
+A chest opens even if you already carry 99 of what is inside. The extra item is lost.
+Recommended

@@ -1,0 +1,2 @@
+Sleeping at an inn costs nothing.
+Group: Inn

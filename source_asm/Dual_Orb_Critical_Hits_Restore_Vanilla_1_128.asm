@@ -5,4 +5,4 @@ lorom
 
 org $20C0C0
     db $7F,$00              ; AND #$007F (mask)
-    db $D0,$0D              ; BNE +$0D (skip crit)
+    db $D0,$06              ; BNE +$06 (skip crit)

@@ -1,0 +1,2 @@
+No random battles in the first 30 steps after each one, and fewer after that.
+Group: Enc

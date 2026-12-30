@@ -1,0 +1,2 @@
+One in four physical attacks is a critical hit. The original chance is 1 in 128.
+Group: Crit

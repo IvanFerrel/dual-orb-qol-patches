@@ -1,0 +1,3 @@
+Every surviving hero gets all the EXP from a battle instead of a split share.
+Group: EXP
+Recommended

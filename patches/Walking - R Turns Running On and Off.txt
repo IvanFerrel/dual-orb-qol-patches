@@ -1,0 +1,2 @@
+Press R and a direction to start or stop running. Turn it OFF while Teresa leads you out of the Sealed Shrine, or the scene can freeze.
+Group: Walk

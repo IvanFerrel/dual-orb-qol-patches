@@ -1,0 +1,3 @@
+Hold R to walk twice as fast. Do NOT hold it while Teresa leads you out of the Sealed Shrine, or the scene can freeze.
+Group: Walk
+Recommended

@@ -1,0 +1,2 @@
+Fixes a bug: Luck could go past 99 and show as 02, 03 and so on.
+Recommended
