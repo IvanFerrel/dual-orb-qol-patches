@@ -1,2 +1,0 @@
-Every surviving hero always gets a quarter of the EXP, even when fewer than four are alive.
-Group: EXP

@@ -25,23 +25,15 @@ Tick the ones you want and it creates a patched copy of your ROM. It works with 
 |---|---|---|
 | **Battle EXP** | Full (100%) ⭐ | Every surviving hero gets all the EXP from a battle instead of a split share. |
 | **Battle EXP** | Half (50%) | Every surviving hero always gets half of the EXP. |
-| **Battle EXP** | Quarter (25%) | Every surviving hero always gets a quarter of the EXP, even when fewer than four are alive. |
-| **Battle EXP** | Third (33%) | Every surviving hero always gets a third of the EXP. |
 | **Chests** | Open with 99 Items ⭐ | A chest opens even if you already carry 99 of what is inside. The extra item is lost. |
 | **Critical Hits** | 25% | One in four physical attacks is a critical hit. The original chance is 1 in 128. |
-| **Critical Hits** | 50% | Half of the physical attacks are critical hits. The original chance is 1 in 128. |
 | **Critical Hits** | Always | Every physical attack is a critical hit. |
-| **Demete and Sun Shard** | 2x Longer | The Demete spell and the Sun Shard keep random battles away for twice as long. |
 | **Demete and Sun Shard** | 4x Longer | The Demete spell and the Sun Shard keep random battles away for four times as long. |
-| **Encounters** | 20 Free Steps | No random battles in the first 20 steps after each one, and fewer after that. |
-| **Encounters** | 30 Free Steps | No random battles in the first 30 steps after each one, and fewer after that. |
 | **Encounters** | 40 Free Steps | No random battles in the first 40 steps after each one, and fewer after that. |
 | **Encounters** | L for Fewer ⭐ | Press L and take a step to switch between fewer battles (none in the first 20 steps) and the original rate. It starts with fewer. A sound tells you it changed. |
 | **Encounters** | L for None | Press L and take a step to turn random battles off or back on. Bosses and story battles still happen. A sound tells you it changed. |
 | **Inn** | Free | Sleeping at an inn costs nothing. |
 | **Inn** | Price for One | You pay for one person, no matter how many are in the party. |
-| **Inn** | Price for Three | You always pay for three people. |
-| **Inn** | Price for Two | You always pay for two people. |
 | **Luck** | Always +4 | Every level up gives +4 Luck. In the original game it is random: 0, 2 or 4. |
 | **Luck** | Stops at 99 ⭐ | Fixes a bug: Luck could go past 99 and show as 02, 03 and so on. |
 | **Moon Shard** | 2x Longer | The Moon Shard, which attracts battles, lasts twice as long. Good for leveling up. |
